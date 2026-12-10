@@ -154,7 +154,11 @@ html.ur .btn [data-ur]{font-size:14px;line-height:1.6}
 .box{padding:34px 20px 32px}
 .pp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
 .pc{border:1px solid rgba(205,180,126,.35);border-radius:6px;padding:18px 8px 14px}
-.pc .num{font-family:Jost,sans-serif;font-size:17px;letter-spacing:.04em;color:var(--g2);white-space:nowrap}
+.pc .num{font-family:Jost,sans-serif;font-size:17px;letter-spacing:.04em;color:var(--g2) !important;white-space:nowrap}
+   .pp .ph, .pp .ph a, .pp .ph a:link, .pp .ph a:visited {
+    color: var(--g2) !important;
+    text-decoration: none;
+}
 .pc .acts{flex-direction:column;align-items:stretch;gap:8px;margin-top:12px}
 .pc .btn{min-height:42px;padding:0 10px;font-size:11px;letter-spacing:.12em}
 footer{padding:50px 0 110px;position:relative;z-index:1}
